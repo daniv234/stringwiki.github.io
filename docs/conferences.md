@@ -99,6 +99,9 @@ SIMIS, Shanghai (China), 11-15 Jan 2027
 [21st Asian Winter School on Strings, Particles and Cosmology](https://symposia.kias.re.kr/aws2027)   
 KAIST, Daejeon (Korea), 11-22 Jan 2027
 
+[39th Advanced School in Physics (String Theory in the Era of Human Intelligence)](https://iias.huji.ac.il/event/39th-advanced-school-physics-string-theory-era-human-intelligence)   
+IIAS, Jerusalem (Israel), 03-07 Jan 2027
+
 
 ## 2026
 [String Data 2026](https://rakkyeongseong.github.io/stringdata2026/)  
